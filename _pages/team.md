@@ -15,16 +15,15 @@ redirect_from:
 
 ## Postdoc
 - [Shaofei Huang](https://spyflying.github.io/): PKU (B.S.) CAS (M.S., Ph.D)
-- [Shuyu Yang](https://scholar.google.com.sg/citations?user=U8sKsVYAAAAJ): XJTU (B.S., Ph.D)
 - [Kun Shi](https://scholar.google.com/citations?user=Tpc4RQ8AAAAJ): NJUST (B.S.) ZJU (Ph.D)
 - [Lihua Zhou](https://scholar.google.com/citations?user=7wECe98AAAAJ): HFUT (B.S.) UESTC (Ph.D)
 
 
 ## PhD
 
-- [Ruiyang Zhang](https://ruiyang-061x.github.io/): Fudan (B.S.) UM (Pursuing Ph.D)
-- [Hao Ju](https://haodot.github.io/): DLUT (B.S., M.S.) UM (Pursuing Ph.D)
-- [Jiahao Zhang](https://www.zdzheng.xyz/authors/Jiahao-Zhang): Nankai University (B.Eng.) CityU (M.S.) UM (Pursuing Ph.D)
+- [Ruiyang Zhang](https://zdzheng.xyz/authors/Ruiyang-Zhang): Fudan (B.S.) UM (Pursuing Ph.D)
+- [Hao Ju](https://zdzheng.xyz/authors/Hao-Ju): DLUT (B.S., M.S.) UM (Pursuing Ph.D)
+- [Jiahao Zhang](https://zdzheng.xyz/authors/Jiahao-Zhang): Nankai University (B.Eng.) CityU (M.S.) UM (Pursuing Ph.D)
 - [Feihong Shen](https://vsfh.github.io/): JLU (B.S.) UM (Pursuing Ph.D)
 - Zeju Lin: HITSZ (B.Eng.) UM (Pursuing Ph.D)
 - Chen Xu: Nankai University (B.Eng.) UM (Pursuing Ph.D)
@@ -39,34 +38,34 @@ redirect_from:
 
 ### Macau  
 - [Weifeng Xu](https://zdzheng.xyz/authors/Weifeng-Xu) UM (M.S.)
-- [Yunsong Fang](https://www.zdzheng.xyz/authors/Yunsong-Fang) UM (M.S.)
-- [Qichao Dong](https://www.zdzheng.xyz/authors/Qichao-Dong) UM (M.S.) work at HW
-- [Guiyu Zhang](https://www.zdzheng.xyz/authors/Guiyu-Zhang): SDU (B.S.) UCAS (M.S.) UM (RA)
-- [Yaxuan Li](https://scholar.google.com/citations?user=myfuA38AAAAJ): HITSZ (B.S.) UM (RA) Oxford (Pursuing M.S.)
+- [Yunsong Fang](https://zdzheng.xyz/authors/Yunsong-Fang) UM (M.S.)
+- [Qichao Dong](https://zdzheng.xyz/authors/Qichao-Dong) UM (M.S.) work at HW
+- [Guiyu Zhang](https://zdzheng.xyz/authors/Guiyu-Zhang): SDU (B.S.) UCAS (M.S.) UM (RA)
+- [Yaxuan Li](https://zdzheng.xyz/authors/Yaxuan-Li): HITSZ (B.S.) UM (RA) Oxford (Pursuing M.S.)
 
 ### Singapore (NUS)
 
 - [Yiyang Chen](https://zdzheng.xyz/authors/Yiyang-Chen): Tsinghua (B.S.) 
-- Yiyao Huang: Tsinghua (B.S.) NUS (M.S.)
-- Jiayin Zhu: BIT (B.S.) NUS (M.S.) NUS (Pursuing Ph.D)
+- [Yiyao Huang](https://zdzheng.xyz/authors/Yiyao-Huang): Tsinghua (B.S.) NUS (M.S.)
+- [Jiayin Zhu](https://zdzheng.xyz/authors/Jiayin-Zhu): BIT (B.S.) NUS (M.S.) NUS (Pursuing Ph.D)
 - [Meng Chu](https://zdzheng.xyz/authors/Meng-Chu): BUPT (B.S.) NUS (M.S.) HKU (Pursuing Ph.D)
-- Lidong Zeng: DLUT (B.S.) NUS (M.S.)
-- [Han Yi](https://texaser.github.io/): ECUST (B.S.) NUS (M.S.) UNC (Pursuing Ph.D)
+- [Lidong Zeng](https://zdzheng.xyz/authors/Lidong-Zeng): DLUT (B.S.) NUS (M.S.)
+- [Han Yi](https://zdzheng.xyz/authors/Han-Yi): ECUST (B.S.) NUS (M.S.) UNC (Pursuing Ph.D)
 
 ### Australia (UTS)
 - [Chao Wang](https://zdzheng.xyz/authors/Chao-Wang): UTS (Pursuing Ph.D)
 - [Mu Chen](https://zdzheng.xyz/authors/Mu-Chen): UTS (Ph.D) MBZUAI (Postdoc)
 - [Xuanmeng Zhang](https://zdzheng.xyz/authors/Xuanmeng-Zhang): UTS (Ph.D) NVIDIA
-- [Chuchu Han](https://www.zdzheng.xyz/authors/Chuchu-Han): UTS (Visiting)
-- [Tingyu Wang](https://www.zdzheng.xyz/authors/Tingyu-Wang): UTS (Visiting) HDU (Lecturer)
+- [Chuchu Han](https://zdzheng.xyz/authors/Chuchu-Han): UTS (Visiting)
+- [Tingyu Wang](https://zdzheng.xyz/authors/Tingyu-Wang): UTS (Visiting) HDU (Lecturer)
 - [Zhikun Huang](https://zdzheng.xyz/authors/Zhikun-Huang): UTS (Visiting)
 
 ### Mainland
 - [Yuchen Suo](https://zdzheng.xyz/authors/Yucheng-Suo): ZJU (Ph.D) JD
 - [Xiaolong Shen](https://zdzheng.xyz/authors/Xiaolong-Shen): ZJU (Pursuing Ph.D)
-- Jinliang Liu: ZJU (Pursuing Ph.D)
-- [Xu Zhang](https://www.zdzheng.xyz/authors/Xu-Zhang): ZJU (Pursuing Ph.D)
+- [Jinliang Liu](https://zdzheng.xyz/authors/Jinliang-Liu): ZJU (Pursuing Ph.D)
+- [Xu Zhang](https://zdzheng.xyz/authors/Xu-Zhang): ZJU (Pursuing Ph.D)
 - [Chao Sun](https://zdzheng.xyz/authors/Chao-Sun): ZJU (B.S., M.S.)
 - [Shuyu Yang](https://zdzheng.xyz/authors/Shuyu-Yang): XJTU (Pursuing Ph.D)
 - [Yinan Zhou](https://zdzheng.xyz/authors/Yinan-Zhou): XJTU (Pursuing Ph.D)
-- Lingyu Liu: XJTU (Pursuing Ph.D)
+- [Lingyu Liu](https://zdzheng.xyz/authors/Lingyu-Liu): XJTU (Pursuing Ph.D)
