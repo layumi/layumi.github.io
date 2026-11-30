@@ -42,6 +42,7 @@ redirect_from:
 - [Qichao Dong](https://zdzheng.xyz/authors/Qichao-Dong) UM (M.S.) work at HW
 - [Guiyu Zhang](https://zdzheng.xyz/authors/Guiyu-Zhang): SDU (B.S.) UCAS (M.S.) UM (RA)
 - [Yaxuan Li](https://zdzheng.xyz/authors/Yaxuan-Li): HITSZ (B.S.) UM (RA) Oxford (Pursuing M.S.)
+- [Jiarui Zeng](https://zdzheng.xyz/authors/Jiarui-Zeng) UM (M.S.)
 
 ### Singapore (NUS)
 
