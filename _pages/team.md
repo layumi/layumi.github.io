@@ -16,6 +16,8 @@ redirect_from:
 ## Postdoc
 - [Shaofei Huang](https://spyflying.github.io/): PKU (B.S.) CAS (M.S., Ph.D)
 - [Shuyu Yang](https://scholar.google.com.sg/citations?user=U8sKsVYAAAAJ): XJTU (B.S., Ph.D)
+- [Kun Shi](https://scholar.google.com/citations?user=Tpc4RQ8AAAAJ): NJUST (B.S.) ZJU (Ph.D)
+- [Lihua Zhou](https://scholar.google.com/citations?user=7wECe98AAAAJ): HFUT (B.S.) UESTC (Ph.D)
 
 
 ## PhD
