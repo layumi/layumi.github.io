@@ -89,12 +89,12 @@ ccf_info = {
     "TPAMI": (True, True, False, True),                     # IEEE
     "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)": (True, True, False, True),
     # 格式: is_ccf_a, is_acm_ieee, is_conf, is_trans
-    "ICLR": (True, False, True, False),                    # CCF-B
-    "International Conference on Learning Representations (ICLR)": (False, False, True, False),
+    "ICLR": (True, False, True, False),                    # CCF-A
+    "International Conference on Learning Representations (ICLR)": (True, False, True, False),
     "AAAI": (True, False, True, False),                     # AAAI，非 ACM/IEEE
     "AAAI Conference on Artificial Intelligence (AAAI)": (True, False, True, False),
     # 格式: is_ccf_a, is_acm_ieee, is_conf, is_trans
-    "IJCAI": (False, False, True, False),                    # CCF-A，非 ACM/IEEE
+    "IJCAI": (False, False, True, False),                    # CCF-B，非 ACM/IEEE
     "International Joint Conference on Artificial Intelligence (IJCAI)": (False, False, True, False),
     "NeurIPS": (True, False, True, False),
     # 多媒体 / 图形学领域
@@ -102,7 +102,7 @@ ccf_info = {
     "ACM International Conference on Multimedia (ACM MM)": (True, False, True, False),
     "ACM MULTIMEDIA": (True, False, True, False),
     # 格式: is_ccf_a, is_acm_ieee, is_conf, is_trans
-    "TMM": (True, True, False, True),                      # IEEE, CCF-B
+    "TMM": (True, True, False, True),                      # IEEE, CCF-A
     "IEEE Transactions on Multimedia (TMM)": (True, True, False, True),
     "TIP": (True, True, False, True),                       # IEEE, CCF-A (图形学与多媒体 A 类)
     "IEEE Transactions on Image Processing (TIP)": (True, True, False, True),
