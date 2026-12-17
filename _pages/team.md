@@ -24,7 +24,7 @@ redirect_from:
 - [Ruiyang Zhang](https://zdzheng.xyz/authors/Ruiyang-Zhang): Fudan (B.S.) UM (Pursuing Ph.D)
 - [Hao Ju](https://zdzheng.xyz/authors/Hao-Ju): DLUT (B.S., M.S.) UM (Pursuing Ph.D)
 - [Jiahao Zhang](https://zdzheng.xyz/authors/Jiahao-Zhang): Nankai University (B.Eng.) CityU (M.S.) UM (Pursuing Ph.D)
-- [Feihong Shen](https://vsfh.github.io/): JLU (B.S.) UM (Pursuing Ph.D)
+- [Feihong Shen](https://zdzheng.xyz/authors/Feihong-Shen): JLU (B.S.) UM (Pursuing Ph.D)
 - Zeju Lin: HITSZ (B.Eng.) UM (Pursuing Ph.D)
 - Chen Xu: Nankai University (B.Eng.) UM (Pursuing Ph.D)
 - [Mengieong Hoi](https://zdzheng.xyz/authors/Mengieong-Hoi): UMacau (B.S.) UM (Pursuing Ph.D)

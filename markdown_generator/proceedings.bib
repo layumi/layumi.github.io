@@ -1,3 +1,11 @@
+@inproceedings{shen2027wideuav,
+  title={WideUAV: Cross-View Satellite-Tile Retrieval and Target-Extent Grounding},
+  author={Feihong Shen and Junhao Zhang and Zhedong Zheng},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  abstract={In wide-area satellite imagery, finding the matching tile is only the first step toward localizing a target observed from a UAV: the target must also be grounded within that tile. We study cross-view geo-grounding, a unified setting that combines satellite-tile retrieval with target grounding. To support this task, We introduce WideUAV, a rendered benchmark comprising 3,505 wide satellite tiles annotated with off-centered target bounding boxes and 112,160 UAV queries captured under controlled variations in altitude and heading. In contrast to existing cross-view benchmarks such as University-1652, where satellite images are tightly cropped to 120m x 120m around the target, WideUAV uses 2370m x 1328m satellite images, covering over 200x the area. The drone-view queries are sampled at 32 views per location on a fixed grid of 4 altitudes and 8 headings. We further propose UNISAG (Unified Satellite Retrieval and Grounding), a single model that shares visual representations across retrieval and grounding while incorporating UAV heading and altitude cues. To jointly evaluate retrieval and grounding, we introduce retrieval-gated uIoU, an end-to-end metric that assigns zero uIoU when the correct satellite tile is not retrieved. On this metric, UNISAG achieves 22.67\%, outperforming several competitive re-implemented approaches, including TransGeo, with an 18.87-point gain over the strongest baseline at 3.80\%. We also observe an asymmetric interaction between the two parts: grounding supervision improves the retrieval representation, whereas retrieval supervision improve little to grounding.},
+  year={2027}
+}
+
 @inproceedings{zeng2026satfix,
   title={SatFix: Absolute Visual Localization of UAVs in Satellite Maps from a Single Oblique Image},
   abstract={We study absolute metric UAV localization within a provided geo-referenced satellite region, recovering continuous map position and viewing heading from a single oblique image or a short multi-view clip. Existing cross-view geo-localization methods retrieve the most similar satellite tile from a gallery and report Recall@K, but retrieval depends on gallery sampling, provides no heading estimate, and returns a tile index rather than a continuous coordinate. We propose SatFix, a feed-forward UAV--satellite localization framework built on VGGT-$\Omega$. Satellite-grid features act as queries that aggregate UAV visual evidence, and two lightweight heads regress a 3-DoF pose in the satellite-map frame: continuous 2D position and heading. SatFix requires no explicit 3D map, rendered bird's-eye image, auxiliary sensor, or test-time pose alignment. A single model supports both single- and multi-view inputs, with trajectory constraints used during multi-view training. For metric evaluation, we introduce University-Metric, where satellite imagery is re-collected over a region up to 10.7$\times$ longer on a side (about 114$\times$ the ground area) than the original University-1652 tiles, with continuous position and heading labels for the original UAV tours. With one UAV view, SatFix localizes 52.08% of test frames within 50 m and 17.34% within 10 m, with median position and heading errors of 45.66 m and 20.81 degrees, respectively. Inference takes under 0.1 s per single-view query on an NVIDIA RTX 4090. With nine UAV views, the median position error falls to 21.96 m and the median heading error to 8.73 degrees. Compared with a fine-tuned VGGT-$\Omega$ baseline, SatFix reduces median position error by 34.0% and nine-view median heading error from 25.43 degrees to 8.73 degrees.},
@@ -14,8 +22,8 @@
   eprint = {2609.39132},
   archivePrefix = {arXiv},
   author={Liu, Lingyu and Wang, Yaxiong and Zhu, Li and Zheng, Zhedong},
-  booktitle={arXiv:2609.39132},
-  year={2026}
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027}
 }
 
 @inproceedings{zhang2026vsearcher,
@@ -133,15 +141,15 @@
 }
 
 @inproceedings{sun2026uavreason,
-    author    = {Jintao Sun and Hu Zhang and Donglin Di and Gangyi Ding and Zhedong Zheng},
+    author    = {Jintao Sun and Junhao Zhang and Donglin Di and Gangyi Ding and Zhedong Zheng},
     title     = {Can Vision-Language Models Think from the Sky? Unifying UAV Reasoning and Generation},
     eprint = {2604.05377},
     archivePrefix = {arXiv},
     abstract = {Vision-Language Models have achieved strong progress in ground-view visual understanding, yet they remain brittle in high-altitude Unmanned Aerial Vehicle scenes, where objects are tiny and densely packed, textures are repetitive, and top-down orientations are ambiguous. We introduce UAVReason, a large-scale UAV-native dataset and evaluation suite for studying unified aerial reasoning and generation under this nadir-view domain shift. UAVReason aligns RGB imagery, depth maps, semantic segmentation masks, captions, and question-answer pairs within a consistent aerial domain. It contains 23.6K captioned frames, 273K VQA pairs including 68.2K two-frame temporal questions, and 188.8K cross-modal generation samples across RGB, depth, and segmentation modalities. We further adapt UAVReason-Bagel as a unified understanding-and-generation baseline that jointly optimizes language reasoning and dense visual generation objectives. Experiments show that general-purpose VLMs and off-the-shelf unified generators struggle with UAV-native grounding, while UAVReason-Bagel substantially improves over its pretrained counterpart, increasing VQA-1F F1 from 0.394 to 0.711, VQA-2F F1 from 0.427 to 0.822, and heading-aware VQA F1 from 0.798 to 0.973. For generation, it improves segmentation mIoU to 0.143 and reduces KID from 0.078 to 0.048 for depth-segmentation-text-conditioned RGB synthesis. More importantly, our ablations reveal a bidirectional synergy between synthesis and reasoning. Dense generation objectives improve temporal semantic consistency, while language-level reasoning regularizes sparse-condition image synthesis. These results suggest that unified reasoning and generation provide effective geometry-aware structural priors for physically grounded aerial intelligence. All data, code, and evaluation tools will be released.},
-    booktitle = {arXiv:2604.05377},
+    booktitle = {International Conference on Learning Representations (ICLR)},
 	url = {https://zdzheng.xyz/files/2026/Jintao_UAVReason.pdf},
 	code = {https://github.com/JT-Sun/UAVReason},
-    year      = {2026}
+    year      = {2027}
 }
 
 @inproceedings{lian2026generating,

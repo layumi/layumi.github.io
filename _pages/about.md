@@ -294,6 +294,11 @@ Code ➞ [GitHub](https://github.com/layumi) &nbsp;·&nbsp; Publication ➞ [SCI
 
 <h2 class="mag"><i class="fa-solid fa-mug-hot fa-bounce"></i> News</h2>
 <ul>
+	<li> <strong>ICLR 2027:</strong> 3 papers - 
+	<a href="https://zdzheng.xyz/publication/Can-Visi2027">Think from the Sky</a>, 
+	<a href="https://zdzheng.xyz/publication/WideUAV-2027">WideUAV</a>, 
+	<a href="https://zdzheng.xyz/publication/Uncertai2027">Few-Step Video Generation</a>
+	</li>
 	<li><strong>PI</strong>, FDCT/0209/2025/AMJ, 2026–2029, MOP 1.66M</li>
 	<li> <strong>NeurIPS 2026:</strong> <a href="https://zdzheng.xyz/publication/VSearche2026">Multimodal Search Agent</a></li>
 	<li> <strong>ACM MM 2026:</strong> 2 papers - 

@@ -30,6 +30,16 @@
       "source": "/DQ-painter/",
       "destination": "/DQ-painter/docs/",
       "permanent": true
+    },
+    {
+      "source": "/publication/Uncertai2026",
+      "destination": "/publication/Uncertai2027",
+      "permanent": true
+    },
+    {
+      "source": "/publication/Can-Visi2026",
+      "destination": "/publication/Can-Visi2027",
+      "permanent": true
     }
   ],
   "build": {

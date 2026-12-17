@@ -1,7 +1,7 @@
 ---
 title: "Uncertainty-o: One Model-agnostic Framework for Unveiling Uncertainty in Large Multimodal Models"
 collection: publications
-permalink: /publication/Uncertai2026_1
+permalink: /publication/Uncertai2026
 og_image: '/images/teaser/Uncertai2026_1.jpg'
 date: 2026-01-01
 doi: 
