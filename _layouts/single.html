@@ -61,15 +61,11 @@ layout: default
         {% endif %}
         
 
-        {% if page.citation and page.paperurl and page.blog%}
-          <p> <strong>Recommended citation:</strong> {{ page.citation }} <br /> 
-			  <strong>Download PDF:</strong> <a href="{{ page.paperurl }}"><u>{{ page.paperurl }}</u></a> <br /> 
-		      <strong>中文解读:</strong> <a href="{{ page.blog }}"><u>{{ page.blog }}</u></a></p>             
-        {% elsif page.citation and page.paperurl%}
-          <p> <strong>Recommended citation:</strong> {{ page.citation }} <br /> 
-			  <strong>Download PDF:</strong> <a href="{{ page.paperurl }}"><u>{{ page.paperurl }}</u></a></p>
-        {% elsif page.citation %}
-          <p> <strong>Recommended citation:</strong> {{ page.citation }} </p>
+        {% comment %} PDF 与中文解读各自独立：没有 PDF（如刚录用的会议论文）也要能挂 blog 链接 {% endcomment %}
+        {% if page.citation %}
+          <p> <strong>Recommended citation:</strong> {{ page.citation }}{% if page.paperurl %} <br />
+			  <strong>Download PDF:</strong> <a href="{{ page.paperurl }}"><u>{{ page.paperurl }}</u></a>{% endif %}{% if page.blog %} <br />
+		      <strong>中文解读:</strong> <a href="{{ page.blog }}"><u>{{ page.blog }}</u></a>{% endif %}</p>
         {% endif %}
 		
 		{% if page.code %}
