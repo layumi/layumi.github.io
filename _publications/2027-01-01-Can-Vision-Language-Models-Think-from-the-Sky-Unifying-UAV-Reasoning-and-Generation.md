@@ -2,7 +2,7 @@
 title: "Can Vision-Language Models Think from the Sky? Unifying UAV Reasoning and Generation"
 collection: publications
 permalink: /publication/Can-Visi2027
-og_image: '/images/teaser/Can-Visi2026.jpg'
+og_image: '/images/teaser/Can-Visi2027.jpg'
 date: 2027-01-01
 doi: 
 arxiv: '2604.05377'
