@@ -174,7 +174,10 @@ AUTHOR_ALIAS = {
 }
 
 # 同一项目的不同编号统一到任务书编号，避免 _funding/ 下多出一个页面。
-# SBZ20250900116 是申请书编号，BZ2025029 是任务书编号（以任务书为准）。
+# SBZ20250900116 = 申请书编号，BZ2025029 = 任务书编号（以任务书为准，只保留 /funding/BZ2025029）。
+# 注意：该项目的 4 篇论文（FANet TIP'26、Generating Attribution Reports ACL'26、
+# Pretrain-then-Adapt SIGIR'26、Rigi TIP'26）PDF 致谢里印的是申请书号 SBZ20250900116，
+# 与站点用的任务书号不同是刻意的，不要因此把 bib 改回 SBZ，也不要当成数据错误。
 GRANT_ALIAS = {
     'SBZ20250900116': 'BZ2025029',
 }
