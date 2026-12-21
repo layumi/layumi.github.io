@@ -32,6 +32,11 @@
       "permanent": true
     },
     {
+      "source": "/funding/SBZ20250900116",
+      "destination": "/funding/BZ2025029",
+      "permanent": true
+    },
+    {
       "source": "/publication/Uncertai2026",
       "destination": "/publication/Uncertai2027",
       "permanent": true

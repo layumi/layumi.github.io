@@ -173,6 +173,12 @@ AUTHOR_ALIAS = {
     ('Hu', 'Zhang'): ('Junhao', 'Zhang'),   # 2026 改名
 }
 
+# 同一项目的不同编号统一到任务书编号，避免 _funding/ 下多出一个页面。
+# SBZ20250900116 是申请书编号，BZ2025029 是任务书编号（以任务书为准）。
+GRANT_ALIAS = {
+    'SBZ20250900116': 'BZ2025029',
+}
+
 aff_dict={}
 aff_dict['Yi-Yang'] = 'Professor @ ZJU'
 aff_dict['Tat-Seng-Chua'] = 'Professor @ NUS'
@@ -330,7 +336,9 @@ for pubsource in publist:
                     grant = grant.strip()
                     if not grant:
                         continue
-                    funding_list.append(grant)
+                    grant = GRANT_ALIAS.get(grant, grant)   # 同项目多编号 → 任务书编号
+                    if grant not in funding_list:
+                        funding_list.append(grant)
             # 基金号可能带 '/' 或空格(如 FDCT-0154/2022/A3)，做 slug 供文件名/permalink 用
                     grant_slug = grant.replace('/', '-').replace(' ', '-')
                     fpath = "../_funding/" + grant_slug + ".md"
@@ -351,6 +359,9 @@ for pubsource in publist:
                                 '  {% include archive-single.html %}\n'
                                 '{% endfor %}'
                     )
+
+            # 别名归一 + 去重后的基金串写回 publication 的 funding 字段
+            funding_field = ", ".join(funding_list)
 
             for author in bibdata.entries[bib_id].persons["author"]:
                 #print(author)
