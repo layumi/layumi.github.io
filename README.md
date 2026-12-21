@@ -71,7 +71,7 @@ else you add under `assets/` should be versioned the same way.
 | Sidebar, avatar, social links | `_includes/author-profile.html` | |
 | Archive (paper list) cards | `_includes/archive-single.html` | shared by `publications/`, `blogs/`, tags |
 | Styling / light-dark theme | `assets/css/main.scss`, `_sass/` | see "Theme" |
-| AI-facing summary (GEO) | `llms.txt` (short, curated), `llms-full.txt` (~170 KB) | keep the paper-count wording self-labelled: "80+ published", "90+ incl. preprints" |
+| AI-facing summary (GEO) | `llms.txt` (short, curated), `llms-full.txt` (~170 KB) | keep the paper-count wording self-labelled: "90+ published", "104 listed incl. preprints" |
 | Talks, teaching, portfolio, posts | `_talks/`, `_teaching/`, `_portfolio/`, `_posts/` | |
 
 ## Content workflow A — publications (generated)
