@@ -2,7 +2,7 @@
 permalink: /
 title: "Zhedong Zheng (郑哲东)"
 seo_title: "Zhedong Zheng | Computer Vision, University of Macau"
-excerpt: "Assistant Professor at the Faculty of Information Science and Computing (FIC), University of Macau; PI of the AIGC-DL Lab. Creator of University-1652. 80+ papers, H-index 43. Recruiting PhD & postdocs."
+excerpt: "Assistant Professor at the Faculty of Information Science and Computing (FIC), University of Macau; PI of the AIGC-DL Lab. Creator of University-1652. 90+ papers, H-index 43. Recruiting PhD & postdocs."
 author_profile: true
 classes: wide
 redirect_from: 
@@ -154,7 +154,7 @@ redirect_from:
 <p class="hero-role">Assistant Professor · University of Macau · AIGC-DL Lab</p>  
 <p class="hero-slogan">Better data, reliable AI. 更好的数据，更可靠的 AI</p>
 
-Hi! I am a tenure-track **Assistant Professor** at the [Faculty of Information Science and Computing, University of Macau](https://www.fic.um.edu.mo/people/zhedongzheng/), hosting the [AIGC-DL Lab](https://www.fic.um.edu.mo/research/laboratories/ai-generated-content-aigc-and-data-centric-learning-laboratory/). Previously a postdoctoral research fellow at [NUS](https://www.comp.nus.edu.sg/) with [Prof. Tat-Seng Chua](https://www.chuatatseng.com) and [Prof. Angela Yao](https://www.comp.nus.edu.sg/~ayao/). I received my Ph.D. from the [ReLER Lab](https://reler.net/), [University of Technology Sydney](https://www.uts.edu.au/) (supervised by [Prof. Yi Yang](https://scholar.google.com/citations?user=RMSuNFwAAAAJ) and [Dr. Liang Zheng](https://zheng-lab.cecs.anu.edu.au/)), and my Bachelor’s degree from [Fudan University](https://www.fudan.edu.cn) (2016). I have published **80+ papers** at top-tier venues <a href='https://scholar.google.com/citations?user=XT17oUEAAAAJ'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Flayumi%2Flayumi.github.io@google-scholar-stats%2Fgs_data_shieldsio.json&labelColor=f6f6f6&color=9cf&style=flat&label=citations" alt="googlescholar"></a>.
+Hi! I am a tenure-track **Assistant Professor** at the [Faculty of Information Science and Computing, University of Macau](https://www.fic.um.edu.mo/people/zhedongzheng/), hosting the [AIGC-DL Lab](https://www.fic.um.edu.mo/research/laboratories/ai-generated-content-aigc-and-data-centric-learning-laboratory/). Previously a postdoctoral research fellow at [NUS](https://www.comp.nus.edu.sg/) with [Prof. Tat-Seng Chua](https://www.chuatatseng.com) and [Prof. Angela Yao](https://www.comp.nus.edu.sg/~ayao/). I received my Ph.D. from the [ReLER Lab](https://reler.net/), [University of Technology Sydney](https://www.uts.edu.au/) (supervised by [Prof. Yi Yang](https://scholar.google.com/citations?user=RMSuNFwAAAAJ) and [Dr. Liang Zheng](https://zheng-lab.cecs.anu.edu.au/)), and my Bachelor’s degree from [Fudan University](https://www.fudan.edu.cn) (2016). I have published **90+ papers** at top-tier venues <a href='https://scholar.google.com/citations?user=XT17oUEAAAAJ'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Flayumi%2Flayumi.github.io@google-scholar-stats%2Fgs_data_shieldsio.json&labelColor=f6f6f6&color=9cf&style=flat&label=citations" alt="googlescholar"></a>.
 
 <div style="display:flex; gap:20px; flex-wrap:wrap; margin: 24px 0 28px 0;">
 
@@ -179,7 +179,7 @@ Hi! I am a tenure-track **Assistant Professor** at the [Faculty of Information S
   <div style="flex:1; min-width:200px; background:var(--ct-card-bg); border-radius:12px; padding:18px 20px; text-align:center; box-shadow:0 2px 6px var(--ct-card-shadow);">
     <div style="font-size:13px; color:var(--ct-text-2); margin-bottom:6px;">Academic Output</div>
     <div style="font-size:22px; font-weight:700; line-height:1.35;">
-      <span style="color:var(--ct-success);">80+</span> papers<br>
+      <span style="color:var(--ct-success);">90+</span> papers<br>
       H-index <span style="color:var(--ct-success);">43</span><br>
       <span style="color:var(--ct-success);">15k+</span> citations
     </div>
