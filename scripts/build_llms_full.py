@@ -30,7 +30,7 @@ HEADER = """# Zhedong Zheng (郑哲东) — Full Publication List
 
 > llms-full.txt companion to https://zdzheng.xyz/llms.txt. Complete publication list with authors, venues, abstracts, and links. Each entry links to the corresponding page on the academic homepage.
 
-Zhedong Zheng is a Tenure-track Assistant Professor at the University of Macau, hosting the AIGC-DL Lab. He received his Ph.D. from UTS (ReLER Lab) and B.S. from Fudan University (2016), and was a postdoctoral fellow at NUS. Research: AIGC, Spatial Intelligence, Data-centric AI, Object Re-identification, Domain Adaptation, Geo-localization, Uncertainty Estimation. H-index 41, 14k+ citations.
+Zhedong Zheng is a Tenure-track Assistant Professor at the Faculty of Information Science and Computing, University of Macau, hosting the AIGC-DL Lab. He received his Ph.D. from UTS (ReLER Lab) and B.S. from Fudan University (2016), and was a postdoctoral fellow at NUS. Research: AIGC, Spatial Intelligence, Data-centric AI, Object Re-identification, Domain Adaptation, Geo-localization, Uncertainty Estimation. Creator of University-1652. 90+ papers, H-index 43, 15k+ citations.
 """
 
 
