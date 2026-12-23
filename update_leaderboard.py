@@ -9,7 +9,8 @@ or simply:
 
     python3 update_leaderboard.py     # runs pubsFromBib.py for you
 
-Steps: git pull -> (pubsFromBib.py) -> pull every submodule -> build_blog.py ->
+Steps: git pull -> (pubsFromBib.py) -> make_teasers.py -> build_llms_full.py ->
+pull every submodule -> build_blog.py ->
 regenerate the four README-based pages -> git add / commit / push.
 
 Flags:
@@ -134,6 +135,11 @@ else:
     rc, _ = run(f'"{PY}" scripts/make_teasers.py', check=False)
     if rc != 0:
         warn('分享图生成失败（缺 PyMuPDF？pip install pymupdf），og:image 会退回站点 logo')
+
+# ------------------------------------------- 2c. 重建 llms-full.txt（论文清单）
+# 必须在 pubsFromBib.py 之后：llms-full.txt 是从 _publications/*.md 重新生成的。
+# 即使 --skip-pubs 也要跑：用户自己跑完 pubsFromBib.py 后，这里负责把清单同步掉。
+run(f'"{PY}" scripts/build_llms_full.py')
 
 # ------------------------------------------------------------ 3. 更新各子模块
 if SKIP_SUBMODULES:
