@@ -176,7 +176,7 @@ $ct-asset-version: "{{ site.time | date: '%s' }}";
 .author__urls-icons {
   display: flex;
   align-items: center;
-  column-gap: 0.6em;
+  column-gap: 0.75em;
 }
 
 .author__urls-icons a {
@@ -187,9 +187,16 @@ $ct-asset-version: "{{ site.time | date: '%s' }}";
   padding-bottom: 0;
 }
 
+/* Logo-only links run a notch larger than the 13.5px label text so they read
+   as logos rather than tiny punctuation: Zhihu 1.35em (~18px), Xiaohongshu
+   1.4em (~19px); both land at roughly the same visual height. */
+.author__urls-icons i.fab.fa-zhihu {
+  font-size: 1.35em;
+}
+
 .author__urls-icons .xhs-icon {
-  width: 1.15em;
-  height: 1.15em;
+  width: 1.4em;
+  height: 1.4em;
   fill: #ff2442;
 }
 
