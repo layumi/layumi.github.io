@@ -171,6 +171,28 @@ $ct-asset-version: "{{ site.time | date: '%s' }}";
   }
 }
 
+/* 侧边栏社交图标行：Github 保留文字，Zhihu / Xiaohongshu 只显示 logo。
+   纯图标链接的名称来自 aria-label（写在 author-profile.html 里），这里是视觉层。 */
+.author__urls-icons {
+  display: flex;
+  align-items: center;
+  column-gap: 0.6em;
+}
+
+.author__urls-icons a {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.author__urls-icons .xhs-icon {
+  width: 1.15em;
+  height: 1.15em;
+  fill: #ff2442;
+}
+
 /* ==========================================================================
    作者页（/authors/*）的论文列表
    --------------------------------------------------------------------------
