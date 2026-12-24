@@ -82,6 +82,9 @@
           {% if author.zhihu %}<a href="https://www.zhihu.com/people/{{ author.zhihu }}"><i class="fab fa-zhihu icon-pad-right" aria-hidden="true"></i> Zhihu</a>{% endif %}
         </li>
       {% endif %}
+      {% if author.xiaohongshu %}
+        <li><a href="{{ author.xiaohongshu }}"><i class="fas fa-book icon-pad-right" style="color:#ff2442" aria-hidden="true"></i> Xiaohongshu</a></li>
+      {% endif %}
       {% if author.stackoverflow %}
         <li><a href="https://www.stackoverflow.com/users/{{ author.stackoverflow }}"><i class="fa fab -fw fa-stack-overflow" aria-hidden="true"></i> Stackoverflow</a></li>
       {% endif %}
