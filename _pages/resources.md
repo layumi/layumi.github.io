@@ -149,7 +149,16 @@ table.imgtable code {
 <div align="center">
   <table class="cardtable">
     <tr>
-      <td align="center" width="25%">
+      <td align="center" width="20%">
+        <a href="https://github.com/vsfh/WideUAV">
+          <h3>🛰️</h3>
+          <b>WideUAV</b>
+        </a>
+        <br><sub>Cross-View Satellite-Tile Retrieval<br>&amp; Target-Extent Grounding · ICLR'27</sub>
+        <br><br>
+        <a href="https://github.com/vsfh/WideUAV"><img src="https://img.shields.io/github/stars/vsfh/WideUAV.svg?style=social&label=Star" alt="GitHub stars"></a>
+      </td>
+      <td align="center" width="20%">
         <a href="https://github.com/YsongF/GeoFuse">
           <h3>🛣️</h3>
           <b>GeoFuse</b>
@@ -158,7 +167,7 @@ table.imgtable code {
         <br><br>
         <a href="https://github.com/YsongF/GeoFuse"><img src="https://img.shields.io/github/stars/YsongF/GeoFuse.svg?style=social&label=Star" alt="GitHub stars"></a>
       </td>
-      <td align="center" width="25%">
+      <td align="center" width="20%">
         <a href="https://github.com/JT-Sun/UAVReason">
           <h3>🧠</h3>
           <b>UAVReason</b>
@@ -167,7 +176,7 @@ table.imgtable code {
         <br><br>
         <a href="https://github.com/JT-Sun/UAVReason"><img src="https://img.shields.io/github/stars/JT-Sun/UAVReason.svg?style=social&label=Star" alt="GitHub stars"></a>
       </td>
-      <td align="center" width="25%">
+      <td align="center" width="20%">
         <a href="https://github.com/HaoDot/Video2BEV-Open">
           <h3>🗺️</h3>
           <b>Video2BEV</b>
@@ -176,7 +185,7 @@ table.imgtable code {
         <br><br>
         <a href="https://github.com/HaoDot/Video2BEV-Open"><img src="https://img.shields.io/github/stars/HaoDot/Video2BEV-Open.svg?style=social&label=Star" alt="GitHub stars"></a>
       </td>
-      <td align="center" width="25%">
+      <td align="center" width="20%">
         <a href="https://github.com/YaxuanLi-cn/PairUAV">
           <h3>🚁</h3>
           <b>PairUAV</b>
