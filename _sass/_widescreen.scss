@@ -18,15 +18,14 @@
    until it was zeroed below.
 
    Resulting numbers (content column / running text):
-     1440–1699px → 1280px shell → 964px content → 620px text  (13" Mac)
-     1700–2099px → 1560px shell → 1197px content → 620px text (16" Mac, 27" QHD @1080p)
-     2100px+     → 1780px shell → 1380px content → 620px text (27" QHD @native)
+     1440–1699px → 1280px shell → 964px content → 721px text  (72ch; 13" Mac)
+     1700–2099px → 1560px shell → 1197px content → 801px text (80ch; 16" / 27" @1080p)
+     2100px+     → 1780px shell → 1380px content → 881px text (88ch; 27" QHD @native)
 
    Behaviour:
      < 1440px   : shell untouched — phones, tablets, and the 1280×800 MacBook Air.
-                  Running prose still uses the shared 62ch measure from
-                  _typography.scss (≈72 Latin / ≈34 CJK chars per line).
-     >= 1440px  : dead right gutter removed; text uses the same 62ch measure
+                  Running prose uses the tiered measure from _typography.scss.
+     >= 1440px  : dead right gutter removed; text uses the same tiered measure
      >= 1800px  : talk cards become a filling grid (before this, cards got
                   *smaller* as the window grew, because the row was a flexbox
                   capped by the column: 337px per card at 2560 vs 407px at 1512)

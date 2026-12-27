@@ -42,11 +42,12 @@ $type-size-6                : 0.75em;   // ~12px
 $type-size-7                : 0.6875em; // ~11px
 $type-size-8                : 0.625em;  // ~10px
 
-/* Reading measure for running prose (impeccable typeset: 45–75 chars/line).
-   `ch` is the width of "0" (≈0.556em), not the average text glyph: at the 18px
-   desktop root, 80ch rendered 800.6px and ~93 Latin chars per line (measured
-   2026-12-27), while 62ch renders ~620px and ~72 chars (~34 CJK chars). */
-$prose-measure              : 62ch;
+/* Base reading measure for running prose (page <1700px). `ch` is the width of
+   "0" (≈0.556em), not the average text glyph: at the 18px desktop root 72ch
+   renders ~721px and ~84 Latin chars/line; 62ch gave only 620px (24% of a
+   2560px screen — the owner asked for wider lines on 27"+ displays), so
+   _typography.scss tiers it up to 80ch (>=1700px) and 88ch (>=2100px). */
+$prose-measure              : 72ch;
 
 /* masthead properties */
 $masthead-height            : 70px;
