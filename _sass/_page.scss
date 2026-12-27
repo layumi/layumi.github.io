@@ -36,7 +36,7 @@
 
 .page__title {
   margin-top: 0;
-  line-height: 1;
+  line-height: 1.18;   /* 1.0 made multi-line paper titles collide (mobile 4 lines) */
 
   & + .page__meta {
     margin-top: -0.5em;

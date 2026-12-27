@@ -118,7 +118,7 @@
 
   .badge {
     font-family: var(--font-mono);
-    font-size: 9px;
+    font-size: 11px;   /* was 9px: below the 11px legibility floor */
     font-weight: 500;
     letter-spacing: .06em;
     padding: 2px 7px;
@@ -220,7 +220,7 @@
   
   .coupling-label {
     font-family: var(--font-mono);
-    font-size: 9px;
+    font-size: 11px;   /* was 9px: below the 11px legibility floor */
     font-weight: 500;
     letter-spacing: .04em;
     color: var(--text-tertiary);

@@ -14,7 +14,7 @@ $indent-var                 : 1.3em;
 
 /* system typefaces */
 $serif                      : Georgia, Times, serif;
-$sans-serif                 : -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+$sans-serif                 : -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif;
 $monospace                  : Monaco, Consolas, "Lucida Console", monospace;
 
 /* sans serif typefaces */
@@ -41,6 +41,12 @@ $type-size-5                : 1em;      // ~16px
 $type-size-6                : 0.75em;   // ~12px
 $type-size-7                : 0.6875em; // ~11px
 $type-size-8                : 0.625em;  // ~10px
+
+/* Reading measure for running prose (impeccable typeset: 45–75 chars/line).
+   `ch` is the width of "0" (≈0.556em), not the average text glyph: at the 18px
+   desktop root, 80ch rendered 800.6px and ~93 Latin chars per line (measured
+   2026-12-27), while 62ch renders ~620px and ~72 chars (~34 CJK chars). */
+$prose-measure              : 62ch;
 
 /* masthead properties */
 $masthead-height            : 70px;

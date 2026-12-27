@@ -1,0 +1,76 @@
+/* ==========================================================================
+   READING TYPOGRAPHY
+   --------------------------------------------------------------------------
+   Follows the pbakaus/impeccable "typeset" method (impeccable.style):
+     - prose sits in a 45–75 character measure; we use $prose-measure (62ch,
+       measured ≈72 Latin chars / ≈34 CJK chars per line at the 18px root)
+     - leading is tuned inversely with measure: 1.7 for this bilingual site
+       (the detector's body floor is 1.5–1.7; 1.7 leaves CJK room to breathe)
+     - light-on-dark gets a touch more leading and tracking (same method)
+     - `text-wrap: balance` on headings, `text-wrap: pretty` on running copy
+       (progressive: older browsers keep the default wrapping)
+     - mobile keeps the 16px root, full-width column and 16px side gutter;
+       the measure cap only bites once the column is wider than 62ch
+   Keep this file imported before _cosmos-theme.scss; it overrides _page /
+   _archive defaults but never the colour tokens.
+   ========================================================================== */
+
+$ct-reading-leading: 1.7;
+
+/* ---- 1. One reading measure ---------------------------------------------
+   Markdown pages carry prose as direct children of .page__content; the paper
+   pages (single.html) render citation / code / abstract paragraphs inside
+   `.page__inner-wrap > header`, which the old 1440px-only cap never reached
+   (measured 116 chars/line at 1440 and 168 at 2560 on 2026-12-27). */
+#main .page__content > p:not(.hero-role):not(.hero-slogan):not(.hero-cn),
+#main .page__content > ul,
+#main .page__content > ol,
+#main .page__content > dl,
+#main .page__content > blockquote,
+#main .page__content > .quote-block,
+#main .page__inner-wrap > header > p {
+  max-width: $prose-measure;
+}
+
+/* ---- 2. Leading for running copy ----------------------------------------
+   Only prose blocks, not cards/meta rows: the talk cards and archive cards
+   keep their own component leading. */
+#main .page__content > p:not(.hero-role):not(.hero-slogan):not(.hero-cn),
+#main .page__content > ul > li,
+#main .page__content > ol > li,
+#main .page__content > dl > dd,
+#main .page__content > blockquote,
+#main .page__inner-wrap > header > p {
+  line-height: $ct-reading-leading;
+  text-wrap: pretty;
+  /* Long DOIs / arXiv / Zhihu URLs used to clip at the viewport edge on
+     phones: they are unbreakable tokens, so allow breaking only when needed. */
+  overflow-wrap: anywhere;
+}
+
+/* ---- 3. Headings --------------------------------------------------------- */
+#main h1,
+#main h2,
+#main h3 {
+  text-wrap: balance;
+}
+
+#main .page__content h2,
+#main .page__content h3,
+#main .page__inner-wrap > header > h2,
+#main .page__inner-wrap > header > h3 {
+  line-height: 1.3;
+}
+
+/* ---- 4. Light text on dark surfaces -------------------------------------
+   Dark theme only (auto mode sets data-theme="dark" from the visitor clock):
+   light type on dark blooms, so add a hair of leading and tracking. */
+html[data-theme="dark"] #main .page__content > p:not(.hero-role):not(.hero-slogan):not(.hero-cn),
+html[data-theme="dark"] #main .page__content > ul > li,
+html[data-theme="dark"] #main .page__content > ol > li,
+html[data-theme="dark"] #main .page__content > dl > dd,
+html[data-theme="dark"] #main .page__content > blockquote,
+html[data-theme="dark"] #main .page__inner-wrap > header > p {
+  line-height: 1.74;
+  letter-spacing: 0.01em;
+}

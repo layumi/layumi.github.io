@@ -131,8 +131,8 @@ redirect_from:
 		  line-height: 1.55; color: var(--ct-heading); margin: 0;
 		}
 		.quote-block cite {
-		  font-style: normal; font-size: 12.5px; color: var(--ct-text-3); letter-spacing: 0.04em;
-		  margin-top: 8px; display: block; text-transform: uppercase;
+		  font-style: normal; font-size: 12.5px; color: var(--ct-text-3); letter-spacing: 0.02em;
+		  margin-top: 8px; display: block;
 		}
 		.quote-label { font-size: 12px; color: var(--ct-accent); letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; }
 		h2.mag { font-family: Georgia, "Times New Roman", serif; }

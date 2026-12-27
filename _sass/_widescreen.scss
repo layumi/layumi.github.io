@@ -18,13 +18,15 @@
    until it was zeroed below.
 
    Resulting numbers (content column / running text):
-     1440–1699px → 1280px shell → 964px content → 801px text  (13" Mac)
-     1700–2099px → 1560px shell → 1197px content → 801px text (16" Mac, 27" QHD @1080p)
-     2100px+     → 1780px shell → 1380px content → 801px text (27" QHD @native)
+     1440–1699px → 1280px shell → 964px content → 620px text  (13" Mac)
+     1700–2099px → 1560px shell → 1197px content → 620px text (16" Mac, 27" QHD @1080p)
+     2100px+     → 1780px shell → 1380px content → 620px text (27" QHD @native)
 
    Behaviour:
-     < 1440px   : untouched — phones, tablets, and the 1280×800 MacBook Air
-     >= 1440px  : dead right gutter removed, text keeps an 80ch measure
+     < 1440px   : shell untouched — phones, tablets, and the 1280×800 MacBook Air.
+                  Running prose still uses the shared 62ch measure from
+                  _typography.scss (≈72 Latin / ≈34 CJK chars per line).
+     >= 1440px  : dead right gutter removed; text uses the same 62ch measure
      >= 1800px  : talk cards become a filling grid (before this, cards got
                   *smaller* as the window grew, because the row was a flexbox
                   capped by the column: 337px per card at 2560 vs 407px at 1512)
@@ -36,14 +38,9 @@
 $ws-13: 1280px;
 $ws-16: 1560px;
 $ws-27: 1780px;
-/* Running-text measure. 72ch (721px) was the typographic ideal but too tight for
-   this site: the homepage bio wrapped to 6 lines and read as a narrow ribbon
-   inside a 980px column. 80ch = 801px is the first step that actually changes
-   anything — measured 6→5 lines at 1512, and 6→5 at 2560 too. Going further
-   (84/88ch) buys nothing at 1512 because the column caps at 980px, and 100ch+
-   only pays off on 27" (4 lines) at the cost of ~110 characters per line.
-   Full column (980/1375px) would give 5/3 lines but that is 124ch on 27". */
-$ws-prose: 80ch;
+/* Running-text measure lives in _variables.scss ($prose-measure) and the cap
+   itself in _typography.scss: earlier 72ch/80ch counted `ch` as a character,
+   but at the 18px root 80ch rendered ~93 Latin chars/line (measured 2026-12-27). */
 /* Publication cards are one-per-row; cap them so the citation line cannot run
    past the widest content column. 1380px matches the 27" column exactly, so in
    practice this only guards against a future wider shell — a lower value left a
@@ -69,14 +66,9 @@ $ws-card: 1380px;
     padding-right: 0;
   }
 
-  /* ---- 2. One measure for running text ----------------------------------
-     Media, cards, diagrams and the two-column bands keep the full column.
-     Only direct children are capped, so the lists inside the flex bands
-     ("Open Positions") keep their own narrower width. */
-  #main .page__content > p:not(.hero-role):not(.hero-slogan):not(.hero-cn),
-  #main .page__content > blockquote {
-    max-width: $ws-prose;
-  }
+  /* ---- 2. Running text ------------------------------------------------
+     The measure cap is global in _typography.scss; here we only keep the
+     media/card bands on the full column. */
 
   /* ---- 3. Archive pages: section rules line up with the cards ------------
      On /publications/ the `##` year heading draws a 1px rule the full column

@@ -42,6 +42,7 @@ $ct-asset-version: "{{ site.time | date: '%s' }}";
 @import "archive";
 @import "sidebar";
 @import "pyramid";
+@import "typography";
 @import "vendor/font-awesome/fontawesome";
 
 .fa-beat, .fa-bounce, .fa-fade, .fa-beat-fade, .fa-flip, .fa-pulse, .fa-shake, .fa-spin, .fa-spin-pulse
