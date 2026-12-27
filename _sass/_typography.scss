@@ -85,6 +85,24 @@ html[data-theme="dark"] {
   overflow-wrap: anywhere;
 }
 
+/* ---- 2b. Word-style justification ---------------------------------------
+   Every line fills the measure except the last line of a block (and a line
+   ending at a forced <br>), which stays left-aligned. Only at >=768px:
+   on a 390px phone the Latin line is ~42 chars and justification opens
+   visible rivers (screenshot 2026-12-27), so phones keep the ragged-left
+   default. Paper citation / code paragraphs stay left-aligned too (their
+   <br>-separated lines and URLs stretch ugly); only the Abstract paragraph
+   is justified outside .page__content. Lists stay ragged-left: homepage
+   bullets sit in a ~250px column where justify opened huge word gaps. */
+@media screen and (min-width: 768px) {
+  #main .page__content > p:not(.hero-role):not(.hero-slogan):not(.hero-cn),
+  #main .page__content > blockquote,
+  #main .page__inner-wrap > header > h2#abstract + p {
+    text-align: justify;
+    text-align-last: left;
+  }
+}
+
 /* Dark: a touch of tracking on top of the extra leading above. */
 html[data-theme="dark"] #main .page__content > p:not(.hero-role):not(.hero-slogan):not(.hero-cn),
 html[data-theme="dark"] #main .page__content > ul > li,
