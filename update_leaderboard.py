@@ -127,7 +127,8 @@ else:
     run(f'"{PY}" pubsFromBib.py', cwd=os.path.join(ROOT, 'markdown_generator'))
 
 # ---------------------------------------- 2b. 论文首页分享图（og:image）
-# 必须在 pubsFromBib.py 之后：它清空 _publications 重建，og_image 由这一步重新写回。
+# pubsFromBib.py 现在会按 permalink 保住已有 og_image，并对缺少的新论文自己调用
+# make_teasers.py；这里再跑一遍是幂等兜底（本地 PDF 换了就会重新渲染并刷新图）。
 # 渲染失败（比如没装 PyMuPDF）不应该中止整条流水线，所以 check=False，只记一条警告。
 if SKIP_PUBS:
     print('\n-- skip-pubs: 跳过分享图生成')

@@ -56,6 +56,8 @@ def extract_keywords_bert(title, max_keywords=3):
 
 # --- 生成目录重置 + 安全护栏 -------------------------------------------------
 # 这一步会清空 _publications/_authors/_tag/_funding，然后用 bib 重建。
+# 唯一需要跨清理保住的派生数据是 og_image（分享图路径，由 scripts/make_teasers.py
+# 写进每篇 md）：清空前按 permalink 记下来、重建时写回，新论文在末尾补生成。
 # 旧写法是 `os.system('rm -r ../_publications/*')`：如果工作目录不是
 # markdown_generator/，`../` 会指向仓库之外，等于删别人的东西。所以先把工作目录
 # 锁定到本文件所在目录，并确认那里确实是本站仓库。
@@ -65,6 +67,35 @@ if os.path.basename(_HERE) != 'markdown_generator' or not os.path.isfile(os.path
     sys.exit('❌ 请从本站仓库的 markdown_generator/ 目录运行（会自动锁定路径）：\n'
              '   cd markdown_generator && python3 pubsFromBib.py')
 os.chdir(_HERE)
+
+
+def snapshot_og_images():
+    """清空前记下每篇论文已有的 og_image（permalink -> 图片路径）。
+
+    og_image 是 scripts/make_teasers.py 生成的分享图路径，写在 md 的 permalink 行后。
+    重建 _publications/ 会把它抹掉，而旧论文的图不必重新渲染，所以先把旧值
+    按 permalink 存下来，重建时原样写回；新论文（没有旧值）由文件末尾补生成。
+    """
+    snap = {}
+    pub_dir = os.path.join(_ROOT, '_publications')
+    if not os.path.isdir(pub_dir):
+        return snap
+    for name in os.listdir(pub_dir):
+        if not name.endswith('.md'):
+            continue
+        try:
+            text = open(os.path.join(pub_dir, name), encoding='utf-8').read()
+        except Exception:
+            continue
+        perm = re.search(r'^permalink:\s*(\S+)', text, re.M)
+        og = re.search(r'^og_image:\s*(.+)$', text, re.M)
+        if perm and og:
+            snap[perm.group(1).strip()] = og.group(1).strip().strip("'\"")
+    return snap
+
+
+_prev_og_image = snapshot_og_images()
+print(f'   记住 {len(_prev_og_image)} 篇已有 og_image，重建后写回')
 
 GENERATED_DIRS = ('_publications', '_authors', '_tag', '_funding')
 for _name in GENERATED_DIRS:
@@ -419,7 +450,10 @@ for pubsource in publist:
             
             md += """collection: """ +  publist[pubsource]["collection"]["name"]
 
-            md += """\npermalink: """ + publist[pubsource]["collection"]["permalink"]  + html_filename
+            _permalink = publist[pubsource]["collection"]["permalink"] + html_filename
+            md += """\npermalink: """ + _permalink
+            if _permalink in _prev_og_image:
+                md += "\nog_image: '" + _prev_og_image[_permalink] + "'"
             
             note = False
             if "note" in b.keys():
@@ -528,6 +562,44 @@ for pubsource in publist:
         except KeyError as e:
             print(f'WARNING Missing Expected Field {e} from entry {bib_id}: \"', b["title"][:30],"..."*(len(b['title'])>30),"\"")
             continue
+
+# --- og_image：旧图写回后，仍缺的（新论文）交给 make_teasers.py 补 ---------------
+# 上面按 permalink 把历史 og_image 写回了；剩下的只可能是本次新增、还没有分享图
+# 的论文。只对「有本地 PDF（/files/... 且文件存在）」的调用 scripts/make_teasers.py
+# 渲染补齐（脚本本身是幂等的：PDF 没变、图已存在就跳过）。渲染依赖 PyMuPDF 或
+# macOS sips，失败不阻断 bib→md 构建，只告警。
+def _needs_og_image(md_path):
+    text = open(md_path, encoding='utf-8').read()
+    if re.search(r'^og_image:', text, re.M):
+        return False
+    m = re.search(r'^paperurl:\s*(.+)$', text, re.M)
+    if not m:
+        return False
+    u = m.group(1).strip().strip("'\"")
+    i = u.find('/files/')
+    return i >= 0 and os.path.isfile(os.path.join(_ROOT, u[i + 1:]))
+
+
+_missing_og = [n for n in sorted(os.listdir('../_publications'))
+               if n.endswith('.md') and _needs_og_image(os.path.join('../_publications', n))]
+if _missing_og:
+    print('🖼  新论文缺 og_image %d 篇，调用 scripts/make_teasers.py 生成…' % len(_missing_og))
+    _r = subprocess.run([sys.executable, os.path.join(_ROOT, 'scripts', 'make_teasers.py')],
+                        capture_output=True, text=True)
+    _out = (_r.stdout or '') + (_r.stderr or '')
+    for _line in _out.strip().splitlines():
+        print('   ' + _line)
+    if _r.returncode != 0:
+        print('⚠️  make_teasers.py 退出码 %s，下列论文将没有 og_image: %s'
+              % (_r.returncode, ', '.join(_missing_og)))
+    else:
+        _still = [n for n in _missing_og
+                  if not re.search(r'^og_image:', open(os.path.join('../_publications', n), encoding='utf-8').read(), re.M)]
+        if _still:
+            print('⚠️  仍缺 og_image（无渲染器或渲染失败）:',
+                  ', '.join(n[:50] for n in _still))
+else:
+    print('🖼  og_image 无缺失（沿用/写回 %d 篇，无新增需要生成）' % len(_prev_og_image))
 
 # --- 固定 tag 自检 ---
 # _includes/pyramid.html 的研究金字塔直接写死了下面这些 /tag/<slug>，只由上面那几条
