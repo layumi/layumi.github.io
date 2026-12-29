@@ -39,7 +39,7 @@ Keywords: Cross-view Geo-localization, Spatial Intelligence, Aerial Agents.
 
 ## University-1652 Dataset
 
-### Drone <-> Satellite 
+### (a) Drone <-> Satellite (Standard Protocol)
 
 |Methods | R@1 | AP | R@1 | AP | Reference |
 | -------- | ----- | ---- | ---- |  ---- |  ---- |
@@ -75,8 +75,10 @@ Keywords: Cross-view Geo-localization, Spatial Intelligence, Aerial Agents.
 |FSRA (k=3)| 84.51 | 86.71 | 88.45 | 83.37 | Ming Dai, Jianhong Hu, Jiedong Zhuang, Enhui Zheng. A Transformer-Based Feature Segmentation and Region Alignment Method For UAV-View Geo-Localization. TCSVT 2022. [[Paper]](https://arxiv.org/pdf/2201.09206.pdf)  [[Code]](https://github.com/dmmm1997/fsra) |
 | + UniGeoRS | 83.82 | 86.21 | 88.59 | 82.78 | Liang, X., Tang, H., Zhang, F., Yuan, S., Hu, C., Zheng, D., & Ma, K. (2026). UniGeoRS: A Unified Benchmark for Tri-view Geo-Localization. CVPR 2026. [[Code]](https://github.com/BIT-MSense/UniGeoRS) |
 |TransFG| 84.01 | 86.31 | 90.16 | 84.61 |  Zhao, H., Ren, K., Yue, T., Zhang, C., & Yuan, S. (2024). TransFG: A Cross-View Geo-Localization of Satellite and UAVs Imagery Pipeline Using Transformer-Based Feature Aggregation and Gradient Guidance. IEEE Transactions on Geoscience and Remote Sensing. |
+|SaLPN (ResNet-50)† | 84.37 | 86.51 | - | - | Chen, Q., Zheng, B., Wang, T., Lu, R., Liu, Y., & Zheng, Z. (2026). Scale-adaptive UAV Geo-localization via Height-aware Partition Learning. ACM MM 2026. [[Paper]](https://dl.acm.org/doi/pdf/10.1145/3767308.3835561) [[Code]](https://github.com/C-water/SaLPN) |
 |PAAN | 84.51 | 86.78 | 91.01 | 82.28 | Duc Viet Bui, Masao Kubo, Hiroshi Sato. A Part-aware Attention Neural Network for Cross-view Geo-localization between UAV and Satellite.  Journal of Robotics Networking and Artificial Life 2022 [[Paper]](https://www.researchgate.net/profile/Viet-Bui-9/publication/366091845_A_Part-aware_Attention_Neural_Network_for_Cross-view_Geo-localization_between_UAV_and_Satellite/links/63914181e42faa7e75a6122e/A-Part-aware-Attention-Neural-Network-for-Cross-view-Geo-localization-between-UAV-and-Satellite.pdf) |
 |Swin-B + DWDR | 86.41 | 88.41 | 91.30 | 86.02 | Tingyu W, Zhedong Z, Zunjie Z, Yuhan G, Yi Y, and Chenggang Y. "Learning Cross-view Geo-localization Embeddings via Dynamic Weighted Decorrelation Regularization" IEEE Transactions on Geoscience and Remote Sensing, 2024. [[Paper]](https://ieeexplore.ieee.org/document/10744586) [[Code]](https://github.com/wtyhub/DWDR) |
+|SaLPN (ViT-S)† | 88.19 | 89.79 | - | - | Chen, Q., Zheng, B., Wang, T., Lu, R., Liu, Y., & Zheng, Z. (2026). Scale-adaptive UAV Geo-localization via Height-aware Partition Learning. ACM MM 2026. [[Paper]](https://dl.acm.org/doi/pdf/10.1145/3767308.3835561) [[Code]](https://github.com/C-water/SaLPN) |
 |MBF | 89.05 | 90.61 | 93.15| 88.17 | Runzhe Zhu , Mingze Yang , Ling Yin * , Fei Wu and Yuncheng Yang. "UAV’s Status Is Worth Considering: A Fusion Representations Matching Method for Geo-Localization" Sensors [[Code]](https://github.com/Reza-Zhu/MBF) |
 |MCCG| 89.64 | 91.32 | 94.30 | 89.39 | Tianrui Shen, Yingmei Wei, Lai Kang, Shanshan Wan and Yee-Hong Yang. MCCG: A ConvNeXt-based Multiple-Classifier Method for Cross-view Geo-localization. TCSVT 2023 [[Code]](https://github.com/mode-str/crossview) |
 |SDPL | 90.16 |91.64|93.58 |89.45| Quan Chen, Tingyu Wang, Zihao Yang, Haoran Li, Rongfeng Lu and Yaoqi Sun. SDPL: Shifting-dense partition learning for UAV-view geo-localization. TCSVT 2024. [[Paper]](https://ieeexplore.ieee.org/document/10587023) [[Code]](https://github.com/C-water/SDPL_release) |
@@ -91,6 +93,7 @@ Keywords: Cross-view Geo-localization, Spatial Intelligence, Aerial Agents.
 | MFRGN | 94.33 | 95.24	| 96.15 | 93.94 | Wang, Y., Zhang, J., Wei, R., Gao, W., & Wang, Y. MFRGN: Multi-scale Feature Representation Generalization Network for Ground-to-Aerial Geo-localization. ACM MM2024. [[Paper]](https://dl.acm.org/doi/pdf/10.1145/3664647.3681431) [[Code]](https://github.com/ytao-wang/MFRGN) |
 | CAMP | 94.46 | 95.38 | 96.15 | 92.72 | Wu, Q., Wan, Y., Zheng, Z., Zhang, Y., Wang, G., & Zhao, Z. (2024). Camp: A cross-view geo-localization method using contrastive attributes mining and position-aware partitioning. TGRS 2024. [[Paper]](https://ieeexplore.ieee.org/abstract/document/10644040) [[Code]](https://github.com/Mabel0403/CAMP) |
 | DAC | 94.67 | 95.50 | 96.43 | 93.79 | Xia, P., Wan, Y., Zheng, Z., Zhang, Y., & Deng, J. (2024). Enhancing cross-view geo-localization with domain alignment and scene consistency. TCSVT 2024. [[Paper]](https://ieeexplore.ieee.org/document/10636268) [[Code]](https://github.com/SummerpanKing/DAC)|
+|StructGeo | 94.75 | 95.62 | 96.29 | 94.06 | Chen, X., Wei, Z., Zhang, Y., Peng, M., & Xu, W. (2027). StructGeo: Beyond Element Similarity via Scene Structure Consistency for UAV-Satellite Geo-Localization. AAAI 2027 (Oral). [[Paper]](https://arxiv.org/abs/2612.11223) [[Code]](https://github.com/IntelliSensing/StructGeo) |
 | QDFL | 95.00 | 95.83 | 97.15 | 94.57 | Hu, S., Shi, Z., Jin, T., & Liu, Y. Query-Driven Feature Learning for Cross-View Geo-Localization. TGRS 2025. [[Paper]](https://doi.org/10.1109/tgrs.2025.3558924) | 
 | CDIKTNet | 95.02 | 95.79 | 96.15 | 93.93 | Chen, Z., Yang, Z. X., Rong, H. J., Lang, J., & Li, G. (2026). From Limited Labels to Open Domains: An Efficient Learning Method for Drone-View Geo-Localization. IEEE TMM. [[Paper]](https://doi.org/10.1109/tmm.2026.3716759) |
 | CDM-Net | 95.13 | 96.04 | 96.68 | 94.05 | Zhou, Xin, Xuerong Yang, and Yanchun Zhang. "CDM-Net: A Framework for Cross-View Geo-Localization With Multimodal Data." TGRS 2025. [[Paper]](https://doi.org/10.1109/tgrs.2025.3594544) |
@@ -100,14 +103,17 @@ Keywords: Cross-view Geo-localization, Spatial Intelligence, Aerial Agents.
 |DINO-GFSA | 95.68 | 96.34 | 96.29 | 95.56 | Hu, B., Guo, Y., Cai, J., Li, C., Wang, Y., Wu, S., & Wu, Z. (2026). DINO-GFSA: Geo-Localization via Semantic Gated Fusion and Mamba-based Sequential Aggregation. arXiv 2026. [[Paper]](https://arxiv.org/abs/2606.00784) [[Code]](https://github.com/Bear611/DINO-GFSA) |
 | GeoBridge* | 95.82 | 97.77 | 97.14 | 95.05 | Z Song, J Zhang, D Wang, Z Zhou, W Liu, H Guo, E Wang, B Du (2026). Geobridge: A semantic-anchored multi-view foundation model bridging images and text for geo-localization. CVPR 2026 [[Code]](https://github.com/MiliLab/GeoBridge) |
 |BGG | 96.24 | 96.81 | 97.57 | 95.44 | Wang, W., Quan, D., Huyan, N., Wang, S., Li, Y., He, P., & Jiao, L. (2026). BGG: Bridging the Geometric Gap between Cross-View Images by Vision Foundation Model Adaptation for Geo-Localization. arXiv 2026. [[Paper]](https://arxiv.org/abs/2605.10345) |
+|SkyPart | 96.47 | 97.77 | 98.43 | 98.24 | Tran, C.-N., Dao-Sy, D.-M., Huynh, T.-K., Pham, P.-H., Nguyen-Lam, P.-Q., & Tran-Thanh, L. (2026). Weather-Robust Cross-View Geo-Localization via Prototype-Based Semantic Part Discovery. NeurIPS 2026. [[Paper]](https://neurips.cc/virtual/2026/poster/148562) [[Code]](https://github.com/chisngyen/SkyPart) |
 |Warp-free (GeoCoM) | 97.42 | 97.84 | 97.72 | 96.40 | Song, Z., Xu, L., Jiang, R., Zhang, Y., Li, K., Zhang, Y., & Guo, Y. (2026). Warp-free Cross-view Geo-Localization via Feature-space Consensus Mining. ECCV 2026. [[Paper]](https://arxiv.org/abs/2608.09321) |
 |(MGS)²-Net | 97.60 | 98.03 | 98.86 | 97.25 | Li, M., He, M., Li, C., Chen, C., Shao, X., & Meng, Z. (2026). (MGS)²-Net: Unifying Micro-Geometric Scale and Macro-Geometric Structure for Cross-View Geo-Localization (336×336 test). arXiv 2026. [[Paper]](https://arxiv.org/abs/2602.10704) |
 
 * Extra dataset is used. 
 
+†: The method uses additional drone flight height information.
+
 [Multi-weather leaderboard](https://github.com/wtyhub/MuseNet/blob/master/State-of-the-art.md)
 
-### Ground <-> Satellite
+### (b) Ground <-> Satellite (Standard Protocol)
 
 | Methods | Training Set | R@1 | AP | R@1 | AP | Reference |
 | -------- | -------- | ----- | ---- | ---- |  ---- |  ---- |
@@ -124,6 +130,16 @@ Keywords: Cross-view Geo-localization, Spatial Intelligence, Aerial Agents.
 |VICI| Satellite + Ground | 24.66 | -  | - | - | Zhang, X., Shore, T., Chen, C., Mendez, O., Hadfield, S., & Wshah, S. (2025). VICI: VLM-Instructed Cross-view Image-localisation. ACM MM UAVM Workshop 2025. [[Paper]](https://arxiv.org/pdf/2507.04107)[[Code]](https://github.com/tavisshore/VICI) |
 |VICI| Satellite + Drone + Ground | 27.49 | -  | - | - | |
 |VICI + VLM| Satellite + Drone + Ground | 30.21 | -  | - | - | |
+
+### (c) Video Setting (Multi-frame UAV Input)
+
+| Method | Dataset | Setting | #frame | D→S R@1 | D→S AP | S→D R@1 | S→D AP | Reference |
+| -------- | -------- | -------- | ----- | ----- | ---- | ---- | ---- |  ---- |
+| TokenGeo | University-1652 | Standard test split | 14 | 98.57 | 98.85 | 96.01 | 96.82 | Pan, C., Tang, Y., Li, W., & Qin, J. (2027). TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization. AAAI 2027. [[Paper]](https://arxiv.org/abs/2612.25006) [[Code]](https://github.com/YQtang04/TokenGeo) |
+| Video2BEV | UniV | 45° (Standard test split) | 54 | 96.29 | 96.80 | 96.01 | 96.57 | Ju, H., Huang, S., Liu, S., & Zheng, Z. (2025). Video2BEV: Transforming Drone Videos to BEVs for Video-based Geo-localization. ICCV 2025. [[Paper]](https://arxiv.org/abs/2411.13610) [[Code]](https://github.com/HaoDot/Video2BEV-Open) |
+| Video2BEV | UniV | 30° elevation | 54 | 91.73 | 93.01 | 92.58 | 93.65 | Ju, H., Huang, S., Liu, S., & Zheng, Z. (2025). Video2BEV: Transforming Drone Videos to BEVs for Video-based Geo-localization. ICCV 2025. [[Paper]](https://arxiv.org/abs/2411.13610) [[Code]](https://github.com/HaoDot/Video2BEV-Open) |
+
+Video-setting rows use different benchmarks and are not a same-dataset ranking. TokenGeo is training-free and uses 14 UAV frames. Video2BEV uses all 54 frames in each 2-fps video by default.
 
 
 
@@ -145,6 +161,7 @@ Official split, clear weather. Sorted by Drone -> Satellite R@1.
 |LPN (block=2)† | 83.05 | 94.89 | Tingyu W, Zhedong Z, Chenggang Y, and Yi Y. Each Part Matters: Local Patterns Facilitate Cross-view Geo-localization. TCSVT 2021. [[Paper]](https://arxiv.org/abs/2008.11646)  [[Code]](https://github.com/wtyhub/LPN) |
 |DINOv2-based | 86.27 | 96.83 | Yang, J., Qin, D., Tang, H., Tao, S., Bie, H., & Ma, L. (2025). DINOv2-Based UAV Visual Self-Localization in Low-Altitude Urban Environments. IEEE RA-L. |
 |MCCG | 89.19 | 96.87 | Tianrui Shen, Yingmei Wei, Lai Kang, Shanshan Wan and Yee-Hong Yang. MCCG: A ConvNeXt-based Multiple-Classifier Method for Cross-view Geo-localization. TCSVT 2023. [[Code]](https://github.com/mode-str/crossview) |
+|SkyPart | 91.85 | 97.81 | Tran, C.-N., Dao-Sy, D.-M., Huynh, T.-K., Pham, P.-H., Nguyen-Lam, P.-Q., & Tran-Thanh, L. (2026). Weather-Robust Cross-View Geo-Localization via Prototype-Based Semantic Part Discovery. NeurIPS 2026. [[Paper]](https://neurips.cc/virtual/2026/poster/148562) [[Code]](https://github.com/chisngyen/SkyPart) |
 |SHAA | 93.69 | 98.76 | Nanhua Chen, Dongshuo Zhang, Kai Jiang, Meng Yu, Yeqing Zhu, and Tai-shan Lou. SHAA: Spatial Hybrid Attention Network With Adaptive Cross-Entropy Loss Function for UAV-View Geo-Localization. TCSVT 2025. |
 |DINO-GFSA | 97.17 | 99.57 | Hu, B., Guo, Y., Cai, J., Li, C., Wang, Y., Wu, S., & Wu, Z. (2026). DINO-GFSA: Geo-Localization via Semantic Gated Fusion and Mamba-based Sequential Aggregation. [[Paper]](https://arxiv.org/abs/2606.00784) [[Code]](https://github.com/Bear611/DINO-GFSA) |
 
@@ -182,6 +199,7 @@ Clear weather. Sorted by Drone -> Satellite R@1.
 |FSRA | 68.25 | 73.45 | 83.75 | 76.67 | Ming Dai, Jianhong Hu, Jiedong Zhuang, Enhui Zheng. A Transformer-Based Feature Segmentation and Region Alignment Method For UAV-View Geo-Localization. TCSVT 2022. [[Paper]](https://arxiv.org/pdf/2201.09206.pdf) [[Code]](https://github.com/dmmm1997/fsra) |
 |IFSs | 77.57 | 81.30 | 93.75 | 89.49 | Ge, F., Zhang, Y., Liu, Y., Wang, G., Coleman, S., Kerr, D., & Wang, L. (2024). Multibranch Joint Representation Learning Based on Information Fusion Strategy for Cross-View Geo-Localization. IEEE TGRS, 62: 1-16. |
 |Safe-Net | 81.05 | 84.76 | 97.50 | 86.36 | Lin, J., Luo, Z., Lin, D., Li, S., & Zhong, Z. (2024). A Self-Adaptive Feature Extraction Method for Aerial-View Geo-Localization. IEEE TIP, 34: 126-139. |
+|SaLPN† | 81.92 | 85.23 | - | - | Chen, Q., Zheng, B., Wang, T., Lu, R., Liu, Y., & Zheng, Z. (2026). Scale-adaptive UAV Geo-localization via Height-aware Partition Learning. ACM MM 2026. [[Paper]](https://dl.acm.org/doi/pdf/10.1145/3767308.3835561) [[Code]](https://github.com/C-water/SaLPN) |
 |MCCG | 82.22 | 85.47 | 93.75 | 89.72 | Tianrui Shen, Yingmei Wei, Lai Kang, Shanshan Wan and Yee-Hong Yang. MCCG: A ConvNeXt-based Multiple-Classifier Method for Cross-view Geo-localization. TCSVT 2023. [[Code]](https://github.com/mode-str/crossview) |
 |SDPL | 82.95 | 85.82 | 93.75 | 83.75 | Quan Chen, Tingyu Wang, Zihao Yang, Haoran Li, Rongfeng Lu and Yaoqi Sun. SDPL: Shifting-dense partition learning for UAV-view geo-localization. TCSVT 2024. [[Paper]](https://ieeexplore.ieee.org/document/10587023) [[Code]](https://github.com/C-water/SDPL_release) |
 |CCR | 87.08 | 89.55 | 92.50 | 88.54 | Du, H., He, J., & Zhao, Y. (2024). CCR: A Counterfactual Causal Reasoning-Based Method for Cross-View Geo-Localization. IEEE TCSVT, 34(11): 11630-11643. |
@@ -195,9 +213,12 @@ Clear weather. Sorted by Drone -> Satellite R@1.
 |Game4Loc | 94.62 | 95.59 | 93.75 | 93.06 | Ji, Y., He, B., Tan, Z., & Wu, L. (2025). Game4Loc: A UAV Geo-Localization Benchmark from Game Data. AAAI 2025: 3913-3921. |
 |CAMP | 95.40 | 96.38 | 96.25 | 93.69 | Wu, Q., Wan, Y., Zheng, Z., Zhang, Y., Wang, G., & Zhao, Z. (2024). CAMP: A Cross-view Geo-localization Method Using Contrastive Attributes Mining and Position-aware Partitioning. TGRS 2024. [[Paper]](https://ieeexplore.ieee.org/abstract/document/10644040) [[Code]](https://github.com/Mabel0403/CAMP) |
 |MEAN | 95.50 | 96.46 | 97.50 | 94.75 | Chen, Zhongwei, Zhao-Xu Yang, and Hai-Jun Rong. "Multi-level embedding and alignment network with consistency and invariance learning for cross-view geo-localization." TGRS 2025. |
+|SkyPart | 97.25 | 97.90 | 100.00 | 97.36 | Tran, C.-N., Dao-Sy, D.-M., Huynh, T.-K., Pham, P.-H., Nguyen-Lam, P.-Q., & Tran-Thanh, L. (2026). Weather-Robust Cross-View Geo-Localization via Prototype-Based Semantic Part Discovery. NeurIPS 2026. [[Paper]](https://neurips.cc/virtual/2026/poster/148562) [[Code]](https://github.com/chisngyen/SkyPart) |
 |DAC | 96.80 | 97.54 | 97.50 | 94.06 | Xia, P., Wan, Y., Zheng, Z., Zhang, Y., & Deng, J. (2024). Enhancing cross-view geo-localization with domain alignment and scene consistency. TCSVT 2024. [[Paper]](https://ieeexplore.ieee.org/document/10636268) [[Code]](https://github.com/SummerpanKing/DAC) |
 |(MGS)²-Net | 98.45 | 98.78 | 98.75 | 96.50 | Li, M., He, M., Li, C., Chen, C., Shao, X., & Meng, Z. (2026). (MGS)²-Net: Unifying Micro-Geometric Scale and Macro-Geometric Structure for Cross-View Geo-Localization. [[Paper]](https://arxiv.org/abs/2602.10704) |
 |BGG | 99.30 | 99.46 | 98.75 | 98.22 | Wang, W., Quan, D., Huyan, N., Wang, S., Li, Y., He, P., & Jiao, L. (2026). BGG: Bridging the Geometric Gap between Cross-View Images by Vision Foundation Model Adaptation for Geo-Localization. [[Paper]](https://arxiv.org/abs/2605.10345) |
+
+†: The method uses additional drone flight height information.
 
 
 ### (b) Multi-weather Protocol (150 m)
@@ -259,11 +280,13 @@ Mean R@1 / AP over ten weather conditions, following the [multi-weather leaderbo
 |GANet | 96.38 | 99.12 | 99.41 | 99.85 | Su, F., Zhou, Z., Zhang, H., & Zhang, H. (2026). Hierarchical feature alignment for cross-view geo-localization. Scientific Reports. |
 | ConGeo | 96.6 | 98.9 | 99.2 | 99.7 | Mi, L., Xu, C., Castillo-Navarro, J., Montariol, S., Yang, W., Bosselut, A., & Tuia, D. (2025). Congeo: Robust cross-view geo-localization across ground view variations. In ECCV 2024 |
 | FRGeo | 97.06 | 99.25 | 99.47 | 99.85 | Zhang, Qingwang, and Yingying Zhu. "Aligning Geometric Spatial Layout in Cross-View Geo-Localization via Feature Recombination." In AAAI 2024 |
+| SinGeo | 97.30 | - | - | 99.90 | Chen, Y., Chen, X., Li, J., Tang, J., & Wu, T. (2026). SinGeo: Unlock Single Model's Potential for Robust Cross-View Geo-Localization. CVPR 2026 (Highlight). [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SinGeo_Unlock_Single_Models_Potential_for_Robust_Cross-View_Geo-Localization_CVPR_2026_paper.html) [[Code]](https://github.com/Yangchen-nudt/SinGeo) |
 | ArcGeo* | 98.33 | 97.47 | 99.48 | 99.67| Shugaev, M., Semenov, I., Ashley, K., Klaczynski, M., Cuntoor, N., Lee, M. W., & Jacobs, N. (2024). ArcGeo: Localizing Limited Field-of-View Images using Cross-view Matching. WACV 2024 |
 | MFRGN | 98.67 | 99.57 | 99.71 | 99.85 | Wang, Y., Zhang, J., Wei, R., Gao, W., & Wang, Y. MFRGN: Multi-scale Feature Representation Generalization Network for Ground-to-Aerial Geo-localization. ACM MM2024. [[Paper]](https://dl.acm.org/doi/pdf/10.1145/3664647.3681431) [[Code]](https://github.com/ytao-wang/MFRGN) | 
 | Sample4Geo| 98.68 | 99.68 | 99.78 | 99.87 | Fabian Deuser, Konrad Habel, Norbert Oswald. Sample4Geo: Hard Negative Sampling For Cross-View Geo-Localisation. ICCV 2023 [[Paper]](https://openaccess.thecvf.com/content/ICCV2023/html/Deuser_Sample4Geo_Hard_Negative_Sampling_For_Cross-View_Geo-Localisation_ICCV_2023_paper.html) [[Code]](https://github.com/Skyy93/Sample4Geo) |
 | BEV | 98.71 | 99.70 | 99.78 | 99.86 | Ye, J., Lv, Z., Li, W., Yu, J., Yang, H., Zhong, H., & He, C. (2024). Cross-view image geo-localization with Panorama-BEV Co-Retrieval Network. ECCV2024. [[Code]](https://github.com/yejy53/EP-BEV) |
-|CLGT | 98.85 | 99.71 | 99.81 | 99.86 | Songsong Ouyang, Yingying Zhu. CVGL: Causal Learning and Geometric Topology. arXiv 2026. [[Paper]](https://arxiv.org/abs/2603.12551) [[Code]](https://github.com/oyss-szu/CLGT) |
+| AuxGeo | 98.80 | 99.71 | 99.75 | 99.85 | Xia, P., Yu, L., Wan, Y., Wu, Q., Chen, P., Zhong, L., Yao, Y., Wei, D., Liu, X., Ru, L., Zhang, Y., Lao, J., Chen, J., Yang, M., & Zhang, Y. (2025). Cross-view geo-localization with panoramic street-view and VHR satellite imagery in decentrality settings. ISPRS Journal of Photogrammetry and Remote Sensing, 227, 1-11. [[Paper]](https://doi.org/10.1016/j.isprsjprs.2025.04.033) [[Code]](https://github.com/SummerpanKing/DReSS) |
+|CLGT (γ=0.5) | 98.85 | 99.71 | 99.81 | 99.86 | Songsong Ouyang, Yingying Zhu. CVGL: Causal Learning and Geometric Topology. NeurIPS 2025. [[Paper]](https://papers.neurips.cc/paper_files/paper/2025/hash/70b41fdc029f59d47be4dbd70884cf31-Abstract-Conference.html) [[Code]](https://github.com/oyss-szu/CLGT) |
 |Warp-free (GeoCoM) | 99.29 | 99.75 | 99.82 | 99.90 | Zhuo Song, Lian Xu, Runqing Jiang, Yongjian Zhang, Kunhong Li, Ye Zhang, Yulan Guo. Warp-free Cross-view Geo-Localization via Feature-space Consensus Mining. ECCV 2026. [[Paper]](https://arxiv.org/abs/2608.09321) |
 |*: The method utilizes the polar transformation (assuming that all satellite images face north) as input. | |
  |** : The method utilizes the polar prior hint. |
@@ -302,6 +325,7 @@ Mean R@1 / AP over ten weather conditions, following the [multi-weather leaderbo
 | GeoDTR* | 86.21 | 95.44 | 96.72 | 98.77 | Xiaohan Zhang, Xingyu Li, Waqas Sultani, Yi Zhou, Safwan Wshah.  Cross-view Geo-localization via Learning Disentangled Geometric Layout Correspondence [[Paper]](https://arxiv.org/pdf/2212.04074.pdf) [[Code]](https://gitlab.com/vail-uvm/geodtr)|
 | SVT* | 86.35 | 95.67 | 97.07 | 98.61  | Ahn, W. J., Park, S. Y., Pae, D. S., Choi, H. D., & Lim, M. T. (2024). Bridging viewpoints in cross-view geo-localization with Siamese vision transformer. IEEE Transactions on Geoscience and Remote Sensing. | 
 | STG | 86.5 | 95.66 | 96.93 | 98.76 | Liang, J., Bao, M., Dong, H., Xie, L., Liu, R. W., & Chen, N. (2025). DSTG: Distillation Swin Transformer for Cross-view Geo-localization. IEEE Transactions on Geoscience and Remote Sensing. | 
+| SinGeo | 87.10 | - | - | 96.90 | Chen, Y., Chen, X., Li, J., Tang, J., & Wu, T. (2026). SinGeo: Unlock Single Model's Potential for Robust Cross-View Geo-Localization. CVPR 2026 (Highlight). [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SinGeo_Unlock_Single_Models_Potential_for_Robust_Cross-View_Geo-Localization_CVPR_2026_paper.html) [[Code]](https://github.com/Yangchen-nudt/SinGeo) |
 | GANet | 87.52 | 96.00 | 97.05 | 98.80 | Su, F., Zhou, Z., Zhang, H., & Zhang, H. (2026). Hierarchical feature alignment for cross-view geo-localization. Scientific Reports. |
 | FI* | 86.79 | - | - | - | Wenmiao Hu, Yichen Zhang, Yuxuan Liang, Yifang Yin, Anderi Georgecu, An Tran, Hannes Kruppa, See-Kiong Ng, Roger Zimmermann. Beyond Geo-localization: Fine-grained Orientation of Street-view Images by Cross-view Matching with Satellite Imagery. ACM MM 2022 [[Paper]](https://dl.acm.org/doi/pdf/10.1145/3503161.3548102) |
 |GeoDTR+* | 87.61 | 95.48 | 96.52 | 98.34 | Xiaohan Zhang, Xingyu Li, Waqas Sultani, Chen Chen, Safwan Wshah. GeoDTR+: Toward Generic Cross-View Geolocalization via Geometric Disentanglement. TPAMI 2024. [[Paper]](https://arxiv.org/abs/2308.09624) [[Code]](https://gitlab.com/vail-uvm/geodtr_plus) |
@@ -311,8 +335,9 @@ Mean R@1 / AP over ten weather conditions, following the [multi-weather leaderbo
 |Sample4Geo| 90.81 | 96.74 | 97.48 | 98.77 | Fabian Deuser, Konrad Habel, Norbert Oswald. Sample4Geo: Hard Negative Sampling For Cross-View Geo-Localisation. ICCV 2023 [[Paper]](https://openaccess.thecvf.com/content/ICCV2023/html/Deuser_Sample4Geo_Hard_Negative_Sampling_For_Cross-View_Geo-Localisation_ICCV_2023_paper.html) [[Code]](https://github.com/Skyy93/Sample4Geo) |
 | ArcGeo* | 90.90 | 95.84 | 96.77 | - | Shugaev, M., Semenov, I., Ashley, K., Klaczynski, M., Cuntoor, N., Lee, M. W., & Jacobs, N. (2024). ArcGeo: Localizing Limited Field-of-View Images using Cross-view Matching. WACV 2024 | 
 | MFRGN | 91.09 | 96.34 | 97.14 | 98.44 | Wang, Y., Zhang, J., Wei, R., Gao, W., & Wang, Y. MFRGN: Multi-scale Feature Representation Generalization Network for Ground-to-Aerial Geo-localization. ACM MM2024. [[Paper]](https://dl.acm.org/doi/pdf/10.1145/3664647.3681431) [[Code]](https://github.com/ytao-wang/MFRGN) |
+| AuxGeo | 91.86 | 97.23 | 97.79 | 98.93 | Xia, P., Yu, L., Wan, Y., Wu, Q., Chen, P., Zhong, L., Yao, Y., Wei, D., Liu, X., Ru, L., Zhang, Y., Lao, J., Chen, J., Yang, M., & Zhang, Y. (2025). Cross-view geo-localization with panoramic street-view and VHR satellite imagery in decentrality settings. ISPRS Journal of Photogrammetry and Remote Sensing, 227, 1-11. [[Paper]](https://doi.org/10.1016/j.isprsjprs.2025.04.033) [[Code]](https://github.com/SummerpanKing/DReSS) |
 | BEV| 91.90 | 97.23 | 97.84 | 98.84 | Ye, J., Lv, Z., Li, W., Yu, J., Yang, H., Zhong, H., & He, C. (2024). Cross-view image geo-localization with Panorama-BEV Co-Retrieval Network. ECCV2024. [[Code]](https://github.com/yejy53/EP-BEV) |
-|CLGT | 91.97 | 96.95 | 97.72 | 98.77 | Songsong Ouyang, Yingying Zhu. CVGL: Causal Learning and Geometric Topology. arXiv 2026. [[Paper]](https://arxiv.org/abs/2603.12551) [[Code]](https://github.com/oyss-szu/CLGT) |
+|CLGT (γ=0.5) | 91.97 | 96.95 | 97.72 | 98.77 | Songsong Ouyang, Yingying Zhu. CVGL: Causal Learning and Geometric Topology. NeurIPS 2025. [[Paper]](https://papers.neurips.cc/paper_files/paper/2025/hash/70b41fdc029f59d47be4dbd70884cf31-Abstract-Conference.html) [[Code]](https://github.com/oyss-szu/CLGT) |
 |Warp-free (GeoCoM) | 92.23 | 97.24 | 97.87 | 98.87 | Zhuo Song, Lian Xu, Runqing Jiang, Yongjian Zhang, Kunhong Li, Ye Zhang, Yulan Guo. Warp-free Cross-view Geo-Localization via Feature-space Consensus Mining. ECCV 2026. [[Paper]](https://arxiv.org/abs/2608.09321) |
 |*: The method utilizes the polar transformation (assuming that all satellite images face north) as input. | |
  |** : The method utilizes the polar prior hint. |
