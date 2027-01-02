@@ -118,7 +118,7 @@ table.imgtable code {
           <h3>🎓</h3>
           <b>University-1652</b>
         </a>
-        <br><sub>Multi-view Multi-source Benchmark<br>Ground · Drone · Satellite · ACM MM'20</sub>
+        <br><sub>Multi-view Multi-source Benchmark<br>Ground · Drone · Satellite · ACM MM'20 · <a href="https://huggingface.co/datasets/layumi/university-1652">HF Dataset</a></sub>
         <br><br>
         <a href="https://github.com/layumi/University1652-Baseline"><img src="https://img.shields.io/github/stars/layumi/University1652-Baseline.svg?style=social&label=Star" alt="GitHub stars"></a>
       </td>
@@ -136,7 +136,7 @@ table.imgtable code {
           <h3>💬</h3>
           <b>GeoText-1652</b>
         </a>
-        <br><sub>Dense Text Extension<br>ECCV'24</sub>
+        <br><sub>Dense Text Extension<br>ECCV'24 · <a href="https://github.com/MultimodalGeo/GeoText-1652/blob/main/LEADERBOARD.md">Leaderboard</a> · <a href="https://huggingface.co/datasets/truemanv5666/GeoText1652_Dataset">HF Dataset</a></sub>
         <br><br>
         <a href="https://github.com/MultimodalGeo/GeoText-1652"><img src="https://img.shields.io/github/stars/MultimodalGeo/GeoText-1652.svg?style=social&label=Star" alt="GitHub stars"></a>
       </td>
@@ -172,7 +172,7 @@ table.imgtable code {
           <h3>🧠</h3>
           <b>UAVReason</b>
         </a>
-        <br><sub>Aerial Scene Reasoning &amp; Generation Benchmark</sub>
+        <br><sub>Aerial Scene Reasoning &amp; Generation Benchmark<br>ICLR'27 · <a href="https://huggingface.co/datasets/jarvissun/UAVReason_vqa">HF Dataset</a></sub>
         <br><br>
         <a href="https://github.com/JT-Sun/UAVReason"><img src="https://img.shields.io/github/stars/JT-Sun/UAVReason.svg?style=social&label=Star" alt="GitHub stars"></a>
       </td>
@@ -181,7 +181,7 @@ table.imgtable code {
           <h3>🗺️</h3>
           <b>Video2BEV</b>
         </a>
-        <br><sub>Drone Video → Bird's-Eye-View</sub>
+        <br><sub>Drone Video → Bird's-Eye-View<br>ICCV'25</sub>
         <br><br>
         <a href="https://github.com/HaoDot/Video2BEV-Open"><img src="https://img.shields.io/github/stars/HaoDot/Video2BEV-Open.svg?style=social&label=Star" alt="GitHub stars"></a>
       </td>
@@ -190,7 +190,7 @@ table.imgtable code {
           <h3>🚁</h3>
           <b>PairUAV</b>
         </a>
-        <br><sub>Paired UAV Data for Matching</sub>
+        <br><sub>Paired UAV Data for Matching<br><a href="https://www.codabench.org/competitions/15251/">Leaderboard</a></sub>
         <br><br>
         <a href="https://github.com/YaxuanLi-cn/PairUAV"><img src="https://img.shields.io/github/stars/YaxuanLi-cn/PairUAV.svg?style=social&label=Star" alt="GitHub stars"></a>
       </td>
@@ -386,5 +386,5 @@ You could find the point-cloud format Market-1501 Dataset at https://github.com/
 ---
 
 <p align="center">
-  <sub><i>Last updated: July 2026. If you build something cool on top of our benchmarks, we are happy to feature it — drop us an email!</i></sub>
+  <sub><i>Last updated: January 2027. If you build something cool on top of our benchmarks, we are happy to feature it — drop us an email!</i></sub>
 </p>
